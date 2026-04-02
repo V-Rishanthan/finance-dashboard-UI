@@ -1,13 +1,13 @@
-import { createSlice } from '@reduxjs/toolkit';
+import { createSlice } from "@reduxjs/toolkit";
 
 const filtersSlice = createSlice({
-  name: 'filters',
+  name: "filters",
   initialState: {
-    search: '',
-    type: 'all',
-    category: 'all',
-    sortBy: 'date',
-    sortOrder: 'desc',
+    search: "",
+    type: "all",
+    category: "all",
+    sortBy: "date",
+    sortOrder: "desc",
     dateRange: { start: null, end: null },
   },
   reducers: {
@@ -30,11 +30,11 @@ const filtersSlice = createSlice({
       state.dateRange = action.payload;
     },
     resetFilters: (state) => {
-      state.search = '';
-      state.type = 'all';
-      state.category = 'all';
-      state.sortBy = 'date';
-      state.sortOrder = 'desc';
+      state.search = "";
+      state.type = "all";
+      state.category = "all";
+      state.sortBy = "date";
+      state.sortOrder = "desc";
       state.dateRange = { start: null, end: null };
     },
   },

@@ -1,6 +1,3 @@
-// AddExpense.jsx
-// A dedicated page to add a new expense.
-// Junior-friendly: each section is clearly commented for easy understanding.
 
 import { useState, useContext } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
