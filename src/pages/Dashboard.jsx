@@ -70,7 +70,7 @@ function SummaryCard({ title, amount, change, isIncome, isExpense }) {
           ) : (
             <ArrowDownRight className="w-3.5 h-3.5" />
           )}
-          {Math.abs(change)}%
+          {/* {Math.abs(change)}% */}
         </div>
       </div>
 
@@ -136,9 +136,9 @@ export function Dashboard() {
   const expenseChange = useSelector(selectExpenseChange);
 
   const monthlyData = useSelector(selectMonthlyData);
-  const sparklineBalance = useSelector(selectBalanceSparkline);
-  const sparklineIncome = useSelector(selectIncomeSparkline);
-  const sparklineExpense = useSelector(selectExpenseSparkline);
+  // const sparklineBalance = useSelector(selectBalanceSparkline);
+  // const sparklineIncome = useSelector(selectIncomeSparkline);
+  // const sparklineExpense = useSelector(selectExpenseSparkline);
 
   const spendingByCategory = useSelector(selectSpendingByCategory);
 

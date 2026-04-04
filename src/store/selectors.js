@@ -64,6 +64,8 @@ export const selectActiveFilterCount = createSelector(
     if (filters.sortBy !== "date") count++;
     if (filters.sortOrder !== "desc") count++;
     if (filters.dateRange.start || filters.dateRange.end) count++;
+    // check the filters object to see how many are active (not default)
+    console.log("Active filter count:", count);
     return count;
   },
 );
